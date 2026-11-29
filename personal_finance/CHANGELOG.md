@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.28.0
+
+- Documents: the site now reads Fidelity monthly investment reports (for example the HSA) and NetBenefits "Statement Details" pages (for example a 401(k), for any date range). Each one adds real account values for its start and end dates, so the Investments page can show real growth for past months. The Mac uploader sends these files automatically.
+- Fixed: for accounts other than an HSA, the difference between Plaid's balance and its list of holdings is now labeled "Not yet itemized by Plaid" instead of being counted as cash.
+
 ## 0.27.0
 
 - Fixed: Fidelity accounts synced through Plaid are now valued at the account balance Fidelity reports. Money Plaid doesn't list as a holding (such as an HSA's money-market cash) shows as a "Cash and other" line instead of being left out.
