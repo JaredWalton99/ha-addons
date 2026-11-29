@@ -2,6 +2,13 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.33.0
+
+- New Calendar page: your bills and paychecks for the month on their dates, each marked expected, paid, late or different amount. Bills come from the recurring charges you confirmed, and you can add your own (fixed or averaged amount, how often, account, autopay).
+- Paychecks aren't detected automatically yet: add them on the Calendar page so income shows up.
+- Projected balance for each account through next month, with the lowest point before the next paycheck and a warning when it would fall below your low-balance amount (you can change it on the page).
+- Reminders for bills due in the next three days that aren't on autopay, and for bills or paychecks that look late. The dashboard has an Upcoming bills card.
+
 ## 0.32.0
 
 - Faster: the Rules page and saving a rule now take under a second instead of many seconds, and the Audit, Reminders, Net worth, Balance sheet, Investments, Documents and Goals pages load faster. Nothing they show has changed.
