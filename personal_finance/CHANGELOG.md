@@ -2,6 +2,16 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.27.0
+
+- Fixed: Fidelity accounts synced through Plaid are now valued at the account balance Fidelity reports. Money Plaid doesn't list as a holding (such as an HSA's money-market cash) shows as a "Cash and other" line instead of being left out.
+- Investments page: months before the site's first real value are marked as estimates and drawn dashed. Growth and returns for a period without a real starting value say "not enough data yet" instead of showing a misleading number. A new month-by-month table shows each month's change, money put in and growth.
+
+## 0.26.0
+
+- Accounts page: a new "Other data" section shows when EveryDollar transactions, the EveryDollar budget and mortgage statements were last loaded, and how recent their data is.
+- Connections: when you link a bank account through Plaid, the site now suggests an account you already have for the same bank and type, and warns before adding a new one, so the same money isn't counted twice.
+
 ## 0.25.0
 
 - New Investments page: what your investments are worth, how much of the change was money you put in and how much was market growth, and the return for this year, the last 12 months or since the start (money added during the period doesn't inflate the return).
