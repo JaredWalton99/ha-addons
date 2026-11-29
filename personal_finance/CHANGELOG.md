@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.29.0
+
+- EveryDollar categories now come out the same whatever order files arrive in: bank and Plaid transactions that arrive after an EveryDollar export are matched to it too.
+- When several bank charges could match an EveryDollar row, the one with the same payee wins. A new rule is only learned after two agreeing matches, and your own category edits never change the learned rules.
+
 ## 0.28.0
 
 - Documents: the site now reads Fidelity monthly investment reports (for example the HSA) and NetBenefits "Statement Details" pages (for example a 401(k), for any date range). Each one adds real account values for its start and end dates, so the Investments page can show real growth for past months. The Mac uploader sends these files automatically.
