@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.30.0
+
+- Budget page: the month in progress now shows how each category is tracking: spent so far, what's left, a marker for where you'd expect to be by today, and a status (on pace, ahead of pace, under pace, overspent, or not budgeted). Funds show what's remaining. Finished months look as before.
+
 ## 0.29.0
 
 - EveryDollar categories now come out the same whatever order files arrive in: bank and Plaid transactions that arrive after an EveryDollar export are matched to it too.
