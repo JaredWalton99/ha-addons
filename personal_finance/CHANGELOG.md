@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.31.0
+
+- Split transactions: one purchase can now be shared between several categories. Use "Split" on the Transactions page; the editor shows how much is left to assign. Budget, trends, the dashboard and the other reports count each part in its own category. Loan payments stay whole.
+- Purchases you split in EveryDollar are now copied across automatically, and the Audit page counts them as matched. Splits you make yourself are never changed.
+
 ## 0.30.0
 
 - Budget page: the month in progress now shows how each category is tracking: spent so far, what's left, a marker for where you'd expect to be by today, and a status (on pace, ahead of pace, under pace, overspent, or not budgeted). Funds show what's remaining. Finished months look as before.
