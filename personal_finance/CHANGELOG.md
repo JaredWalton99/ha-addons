@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.32.0
+
+- Faster: the Rules page and saving a rule now take under a second instead of many seconds, and the Audit, Reminders, Net worth, Balance sheet, Investments, Documents and Goals pages load faster. Nothing they show has changed.
+- Larger pages of data are sent compressed, and any request that takes more than a second is noted in the add-on log so slow spots are easy to find.
+
 ## 0.31.0
 
 - Split transactions: one purchase can now be shared between several categories. Use "Split" on the Transactions page; the editor shows how much is left to assign. Budget, trends, the dashboard and the other reports count each part in its own category. Loan payments stay whole.
