@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.35.0
+
+- New Balancing page: at the end of each month it works out the transfers that bring each account back in line with the funds it holds (each fund's balance, next month's funding for funds kept in savings, and a cushion you set for checking), for example "Move $500.00 from checking to savings". Copy each transfer, make it at the bank, and it's marked made when the next import shows it.
+- A month is provisional until its files are loaded and the audit is signed off, and balanced once every account is within $1 of its target. Extra money left in checking is fine.
+- A "Balance <month>" reminder appears from the 1st until the month is balanced; savings-to-checking reminders say when the balancing already covers them.
+
 ## 0.34.0
 
 - New Forecast page: the next 12 months (or 6 or 24) of money in and out, each account's balance and your net worth, with a low–high range, warnings before an account would drop below your low-balance amount, and a short explanation of how it's worked out. Each month's forecast is saved so it can be compared with what actually happened.
