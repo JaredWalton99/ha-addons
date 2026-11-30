@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.36.0
+
+- Pay stubs and W-2s: AT&T payslips and W-2s are read automatically (drop them in Downloads, or add them on the Documents page). Only the last four digits of a Social Security number are kept.
+- New Pay page: each paycheck from gross to net, taxes, 401(k) and HSA savings, your savings rate, gaps where a pay stub is missing, and each W-2 checked against your pay stubs.
+- Each pay stub is matched to its bank deposit. The Calendar and Forecast use your latest regular net pay, and reminders tell you when net pay changes or a paycheck arrived without a pay stub.
+
 ## 0.35.0
 
 - New Balancing page: at the end of each month it works out the transfers that bring each account back in line with the funds it holds (each fund's balance, next month's funding for funds kept in savings, and a cushion you set for checking), for example "Move $500.00 from checking to savings". Copy each transfer, make it at the bank, and it's marked made when the next import shows it.
