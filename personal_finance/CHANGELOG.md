@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.34.0
+
+- New Forecast page: the next 12 months (or 6 or 24) of money in and out, each account's balance and your net worth, with a low–high range, warnings before an account would drop below your low-balance amount, and a short explanation of how it's worked out. Each month's forecast is saved so it can be compared with what actually happened.
+- The forecast uses your Calendar bills, your paychecks, each category's last 12 months adjusted for the time of year, your mortgage plan, and the monthly amounts you move into savings for goals and funds. It doesn't count on bonuses or market growth.
+- Calendar: paychecks are now found from your deposits. Add each with one click under "Paychecks we found", or adjust it first.
+
 ## 0.33.0
 
 - New Calendar page: your bills and paychecks for the month on their dates, each marked expected, paid, late or different amount. Bills come from the recurring charges you confirmed, and you can add your own (fixed or averaged amount, how often, account, autopay).
