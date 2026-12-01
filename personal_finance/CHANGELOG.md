@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.37.0
+
+- New Assets page: add your house, vehicles and anything else you own, with a dated value history and where each value came from (Zillow, Redfin, Kelley Blue Book links included). Link the house to the mortgage to see your equity.
+- Net worth, the Balance sheet and the Forecast now include these values, and show net worth both with and without the house. The Forecast holds them at their latest value, with no appreciation assumed.
+- Reminders to update the home value monthly, vehicle values each quarter, and other assets yearly.
+
 ## 0.36.0
 
 - Pay stubs and W-2s: AT&T payslips and W-2s are read automatically (drop them in Downloads, or add them on the Documents page). Only the last four digits of a Social Security number are kept.
