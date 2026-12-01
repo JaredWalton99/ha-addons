@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.40.0
+
+- Tax forms are read automatically: the mortgage 1098, Apple Savings' 1099-INT, Fidelity's HSA 1099-SA and 5498-SA, and the employer's 1095-C (kept for your records), alongside W-2s. Only the last four digits of any ID or account number are kept, and every file is encrypted.
+- New Tax folder page: each year's checklist of the forms to expect from your accounts, which have arrived, their key figures, a Confirm button, and anything that looks off. Add any other form you expect, such as a spouse's W-2.
+- Reminders from late January until each expected form arrives, and when a form needs a look. The Mac uploader recognizes these forms' file names.
+
 ## 0.39.0
 
 - Stored documents (statements, pay stubs, W-2s) and files waiting in the upload inbox are now encrypted on disk. Existing files are encrypted automatically on the first start, each one checked before the unencrypted copy is removed. Documents open exactly as before.
