@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.39.0
+
+- Stored documents (statements, pay stubs, W-2s) and files waiting in the upload inbox are now encrypted on disk. Existing files are encrypted automatically on the first start, each one checked before the unencrypted copy is removed. Documents open exactly as before.
+- The encryption key lives in the add-on's private data folder and is included in Home Assistant backups. If it were lost, the PDFs couldn't be opened, but the figures already read from them stay. A warning appears if any file is left unencrypted or the key goes missing.
+
 ## 0.38.0
 
 - Automatic house value: with a RentCast API key in the Configuration tab (rentcast_api_key, optional), the house value updates itself once a month with a low–high range; at most 45 checks a month. A Check now button is on the Assets page.
