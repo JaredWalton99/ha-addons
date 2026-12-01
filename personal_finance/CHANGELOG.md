@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.38.0
+
+- Automatic house value: with a RentCast API key in the Configuration tab (rentcast_api_key, optional), the house value updates itself once a month with a low–high range; at most 45 checks a month. A Check now button is on the Assets page.
+- Once a year the county's appraised value is added from Collin County's public appraisal data as a check. Add the county account number to the house for an exact match.
+- A value that changes by more than 10% waits for you to keep or ignore it, and doesn't count until you do.
+
 ## 0.37.0
 
 - New Assets page: add your house, vehicles and anything else you own, with a dated value history and where each value came from (Zillow, Redfin, Kelley Blue Book links included). Link the house to the mortgage to see your equity.
