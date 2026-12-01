@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.41.0
+
+- Tax tags: mark categories as charitable giving or medical on the Categories page, and override the tag on any single transaction.
+- Year-end summary: a new tab on the Tax folder page gathers the year's W-2 income, interest, mortgage interest and property tax, HSA contributions and withdrawals, giving and medical spending, and any forms still missing. Print it or download a CSV for your tax preparer. It organizes your numbers; it is not tax advice.
+
 ## 0.40.0
 
 - Tax forms are read automatically: the mortgage 1098, Apple Savings' 1099-INT, Fidelity's HSA 1099-SA and 5498-SA, and the employer's 1095-C (kept for your records), alongside W-2s. Only the last four digits of any ID or account number are kept, and every file is encrypted.
