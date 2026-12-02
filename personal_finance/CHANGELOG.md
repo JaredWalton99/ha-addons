@@ -2,6 +2,13 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.43.0
+
+- Recovery key: set up a recovery key on the People page. It is shown once, for your password manager; the add-on keeps only the lock, never the key.
+- Monthly archive: once a month the add-on makes a finance-only archive locked with that key, so neither the Pi nor a Home Assistant backup can open it. You can also make one at any time.
+- The Mac uploader downloads each new archive once a day into iCloud Drive → Finance Archive (configurable), and a script in the repo opens an archive with the recovery key.
+- A reminder appears until the recovery key is set up and confirmed.
+
 ## 0.42.0
 
 - Nightly backups: the finance database is now backed up, encrypted, every night at 2:45 am. The add-on keeps two weeks of daily backups, one per month for a year, and one per year. Home Assistant backups include them.
