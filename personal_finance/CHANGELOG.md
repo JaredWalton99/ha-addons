@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.42.0
+
+- Nightly backups: the finance database is now backed up, encrypted, every night at 2:45 am. The add-on keeps two weeks of daily backups, one per month for a year, and one per year. Home Assistant backups include them.
+- A Backups section on the People page shows the last backup, how many are kept and when the next one runs, with a "Back up now" button.
+- A reminder appears if the nightly backup hasn't run for 36 hours.
+
 ## 0.41.0
 
 - Tax tags: mark categories as charitable giving or medical on the Categories page, and override the tag on any single transaction.
