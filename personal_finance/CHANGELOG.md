@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.45.0
+
+- House address in separate fields: street, city, state and ZIP.
+- A "Look up" button finds the house in the county appraisal data and fills in the county Property ID and city, and offers the county's market value as a first value.
+- Clearer error messages on the Assets page when something in the form doesn't fit.
+
 ## 0.44.0
 
 - Monthly restore test: once a month the add-on loads its newest backup into a separate scratch database and checks it against the live data. The result shows in the Backups card on the People page, with a "Run restore test" button, and a reminder appears if it fails.
