@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.44.0
+
+- Monthly restore test: once a month the add-on loads its newest backup into a separate scratch database and checks it against the live data. The result shows in the Backups card on the People page, with a "Run restore test" button, and a reminder appears if it fails.
+- Home Assistant sensors: the add-on reports three harmless values to Home Assistant (last backup time, restore test result, number of reminders due), never balances or names. Home Assistant will ask you to allow the add-on to use its API.
+- The archive-opening script now writes the opened copy to a private temporary folder by default, never next to the archive in iCloud Drive.
+
 ## 0.43.0
 
 - Recovery key: set up a recovery key on the People page. It is shown once, for your password manager; the add-on keeps only the lock, never the key.

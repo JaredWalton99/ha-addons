@@ -1,6 +1,6 @@
 # Published from the private personal-finance repo (addon/config.yaml). Edit it there.
 name: Personal Finance
-version: "0.43.0"
+version: "0.44.0"
 slug: personal_finance
 description: Private personal finance site (FastAPI + Angular) backed by MariaDB.
 url: https://github.com/JaredWalton99/personal-finance
@@ -8,6 +8,7 @@ arch:
   - aarch64
 image: ghcr.io/jaredwalton99/personal-finance
 init: false
+homeassistant_api: true
 startup: application
 boot: auto
 ports:
