@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.47.0
+
+- Calendar in Home Assistant: a private calendar link (People page) lets Home Assistant's Remote Calendar show your bills and paychecks, with their dates, amounts and whether each was paid.
+- Pensions: each connection sync now saves the pension's estimated monthly benefit, so the pension list on Net worth and Balance sheet is no longer empty.
+
 ## 0.46.0
 
 - Bills we found: the Calendar page now looks back over your history, month by month, and lists the regular bills it finds, with how often they come, the usual day and the amount to expect. Add one as a bill, edit it first, or dismiss it.
