@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.46.0
+
+- Bills we found: the Calendar page now looks back over your history, month by month, and lists the regular bills it finds, with how often they come, the usual day and the amount to expect. Add one as a bill, edit it first, or dismiss it.
+- Bills whose payee text changes can be matched by their category instead.
+- New schedule: every 4 weeks.
+
 ## 0.45.0
 
 - House address in separate fields: street, city, state and ZIP.
