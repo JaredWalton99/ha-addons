@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.51.0
+
+- Credit cards: each card on Accounts shows how much of its limit is in use and when its statement closes, plus an overall figure for all cards.
+- The Chase card's limit comes from Plaid automatically; for other cards, type the limit in once. Each card also takes its statement close day and payment due day ("Last day" for cards that close at month end).
+- New reminder: when a card is above 30% of its limit in the 5 days before its statement closes, you're reminded to pay it down, since the balance at closing is what reaches the credit bureaus.
+
 ## 0.50.1
 
 - Budget: each category and group now shows Planned, Spent (Received for income) and Remaining side by side, instead of a drop-down to switch between them.
