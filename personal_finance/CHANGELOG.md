@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.55.1
+
+- Transactions: rows that need a note (no match, a different amount, or a transfer with no other side) now have a note box right under them. Type why and press Enter; no need to open the row first.
+- Chase transfers between your checking and savings ("Online Transfer to/from CHK or SAV") explain themselves, so they no longer need attention when the other half isn't in the app.
+
 ## 0.55.0
 
 - Credit: upload your Experian or myFICO credit report (PDF) on the Credit page, or drop it in Downloads for the Mac auto-upload. The app reads your FICO score, each account's opened date and limit, and hard inquiries, and logs a report check. It fills in opened dates and card limits you haven't entered (it never changes ones you typed) and lists anything it couldn't match.
