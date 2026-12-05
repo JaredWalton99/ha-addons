@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.50.1
+
+- Budget: each category and group now shows Planned, Spent (Received for income) and Remaining side by side, instead of a drop-down to switch between them.
+- Budget: a note under "Sync with EveryDollar" says when EveryDollar files were last loaded, from the page or from the Mac, and what changed: transactions categorized, categories added, categories you had set that EveryDollar replaced, and how many are still without a category.
+
 ## 0.50.0
 
 - A new Budget page laid out like EveryDollar: one card per group with Planned and Remaining (switch to Spent, or Received for income) and a bar under each category, plus "left to budget" at the top. Step between months with the arrows.
