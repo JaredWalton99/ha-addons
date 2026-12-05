@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.49.1
+
+- Fixed: links from the Dashboard (the Income and Spending tiles, months, categories and Uncategorized) now open Transactions with the same date range and only income or only spending, so the list adds up to the number you clicked. A line above the list shows what it's filtered to, with Clear.
+- Faster: those lists only check the months in the range, instead of every month.
+
 ## 0.49.0
 
 - A simpler sidebar: 11 pages in three groups (Everyday, Wealth, Setup). Related pages are now tabs on one page: Net worth and Balance sheet together with Assets and Investments; Debt and Goals; Pay, Tax folder and Documents; Accounts, Connections and Import; Categories and Rules; Budget and Balancing; Calendar and Recurring; Dashboard and Reminders.
