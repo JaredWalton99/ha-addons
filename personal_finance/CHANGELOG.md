@@ -2,6 +2,15 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.50.0
+
+- A new Budget page laid out like EveryDollar: one card per group with Planned and Remaining (switch to Spent, or Received for income) and a bar under each category, plus "left to budget" at the top. Step between months with the arrows.
+- A Transactions panel on the Budget page with New, Categorized and Pending tabs and a search box. Drag a transaction onto a category to set it (Undo is right there), or use Categorize on a phone or keyboard. When EveryDollar has a likely match, Accept applies it.
+- EveryDollar sync on the Budget page: drop in EveryDollar's transactions file and BudgetItems file and press Sync. It updates the plan and the categories and lists what changed.
+- EveryDollar categories the app didn't have yet (for example under Investments) are now created on sync, so their transactions get a category too. Placeholder items are skipped.
+- When EveryDollar has the same purchase at a slightly different amount or date (a tip, a changed pending amount), its category is copied if there's no doubt about the match; otherwise it shows as a suggestion.
+- EveryDollar now has the final word: a newer EveryDollar file replaces a category you set by hand earlier, and the sync lists each one it changed. A category you set after the latest EveryDollar file stays.
+
 ## 0.49.1
 
 - Fixed: links from the Dashboard (the Income and Spending tiles, months, categories and Uncategorized) now open Transactions with the same date range and only income or only spending, so the list adds up to the number you clicked. A line above the list shows what it's filtered to, with Clear.
