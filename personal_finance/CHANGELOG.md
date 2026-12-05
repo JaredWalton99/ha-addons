@@ -2,6 +2,16 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.54.0
+
+- New Retirement page (under Wealth) that shows whether you're on track, in today's dollars:
+  - Your plan: retirement age, each person's birth year and Social Security estimate, and yearly spending in retirement. The spending figure is suggested from the last 12 months without the mortgage, and the monthly contribution from your pay stubs; you can change either.
+  - On track: how much you'll need, what you're projected to have at retirement (low, typical and high), and how much more to save each month if you're short.
+  - What if: sliders for retirement age, monthly contribution, employer match and return.
+  - Balance trend (what you put in versus growth), and income in retirement from withdrawals, Social Security and pensions.
+- Accounts can be switched in or out of retirement savings; the 401(k) and HSA count by default.
+- Retirement also shows on the Goals page.
+
 ## 0.52.1
 
 - New transaction kind "Investment" for activity inside retirement, HSA and brokerage accounts: payroll contributions, fund buys and sales, and reinvested dividends. Like transfers, these aren't counted as spending or income.
