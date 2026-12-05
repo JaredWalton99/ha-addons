@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.54.2
+
+- Transactions: Explain now works on every row. A transfer with no other side (for example, money moved to open a new bank) stops needing attention once you explain it, including in months without EveryDollar data and in accounts EveryDollar doesn't track. The row shows your note.
+
 ## 0.54.1
 
 - Transactions: months with no EveryDollar data can now be signed off once nothing needs attention. The month bar says only the bank side was checked.
