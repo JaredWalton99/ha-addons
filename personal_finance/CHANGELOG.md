@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.54.1
+
+- Transactions: months with no EveryDollar data can now be signed off once nothing needs attention. The month bar says only the bank side was checked.
+- When Sign off is greyed out because rows still need attention, the month bar now says so.
+
 ## 0.54.0
 
 - New Retirement page (under Wealth) that shows whether you're on track, in today's dollars:
