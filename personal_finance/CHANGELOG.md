@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.55.0
+
+- Credit: upload your Experian or myFICO credit report (PDF) on the Credit page, or drop it in Downloads for the Mac auto-upload. The app reads your FICO score, each account's opened date and limit, and hard inquiries, and logs a report check. It fills in opened dates and card limits you haven't entered (it never changes ones you typed) and lists anything it couldn't match.
+- The PDF itself isn't kept, and neither are names, addresses, birth year, employers or account numbers.
+
 ## 0.54.2
 
 - Transactions: Explain now works on every row. A transfer with no other side (for example, money moved to open a new bank) stops needing attention once you explain it, including in months without EveryDollar data and in accounts EveryDollar doesn't track. The row shows your note.
