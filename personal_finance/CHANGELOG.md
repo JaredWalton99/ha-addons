@@ -2,6 +2,18 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.52.0
+
+- New Credit page (under Wealth) that brings together what affects your credit:
+  - Scores: add each score with its type and source, and see the trend.
+  - Utilization: each card and all cards together, now and at each past statement close.
+  - On-time payments: a month-by-month record for each card and the mortgage, flagging anything late or missed, with your on-time streak.
+  - Accounts: the age of each card and loan, the average age, and any limit changes.
+  - Credit reports: when you're next due to check your free reports, and a log of each check.
+  - Freezes and inquiries: freeze status at Equifax, Experian and TransUnion, and a log of hard inquiries.
+- Accounts: cards and loans take the date they were opened.
+- New reminder to check your free credit reports every 4 months. The "Pay down" card reminder now opens the Credit page.
+
 ## 0.51.0
 
 - Credit cards: each card on Accounts shows how much of its limit is in use and when its statement closes, plus an overall figure for all cards.
