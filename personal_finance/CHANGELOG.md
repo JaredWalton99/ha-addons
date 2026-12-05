@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.49.0
+
+- A simpler sidebar: 11 pages in three groups (Everyday, Wealth, Setup). Related pages are now tabs on one page: Net worth and Balance sheet together with Assets and Investments; Debt and Goals; Pay, Tax folder and Documents; Accounts, Connections and Import; Categories and Rules; Budget and Balancing; Calendar and Recurring; Dashboard and Reminders.
+- Old links and bookmarks still work and open the right tab.
+
 ## 0.48.0
 
 - The Transactions page is now the place to check and fix everything: one search box (payee, category, note or amount), filters for month, account, source and category, and a "Needs attention" view.
