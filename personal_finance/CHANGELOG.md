@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.52.1
+
+- New transaction kind "Investment" for activity inside retirement, HSA and brokerage accounts: payroll contributions, fund buys and sales, and reinvested dividends. Like transfers, these aren't counted as spending or income.
+- The audit no longer asks for an "other side" on these rows ("Transfer with no other side"); it marks them explained. Existing rows in those accounts switch over automatically, and medical purchases paid from an HSA stay spending.
+
 ## 0.52.0
 
 - New Credit page (under Wealth) that brings together what affects your credit:
