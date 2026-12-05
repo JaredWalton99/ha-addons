@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.48.0
+
+- The Transactions page is now the place to check and fix everything: one search box (payee, category, note or amount), filters for month, account, source and category, and a "Needs attention" view.
+- Every row shows where it came from and whether it matches EveryDollar. Rows that don't add up are flagged in plain words, and a Fix panel on each row links it to the right EveryDollar row, explains it, sets the category, splits it, marks it a transfer, or adds it to the calendar.
+- Month sign-off moved here, and the Audit page is retired (old links open Transactions' "Needs attention" view).
+
 ## 0.47.0
 
 - Calendar in Home Assistant: a private calendar link (People page) lets Home Assistant's Remote Calendar show your bills and paychecks, with their dates, amounts and whether each was paid.
