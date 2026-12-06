@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.56.0
+
+- Credit cards are now counted when you pay them, like EveryDollar does (from October 2025). Card purchases become "Card purchase": they don't count as spending and never need a category or a note. The card payment from checking counts instead, under the category (or split) it carries.
+- Months before October 2025 are unchanged.
+- New reminders: "Interest charged" when a card shows an interest or fee charge, and "Balance carried" when a card still owes part of its statement after the due date (needs the card's close and due days on Accounts).
+
 ## 0.55.1
 
 - Transactions: rows that need a note (no match, a different amount, or a transfer with no other side) now have a note box right under them. Type why and press Enter; no need to open the row first.
