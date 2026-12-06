@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.57.0
+
+- EveryDollar reminder: when EveryDollar's data in the app is 3 or more days old and your bank has 5 or more newer transactions, you get a "Download this month's EveryDollar file" reminder. Budget and Transactions show a line saying how far behind it is. Early in a month, they also ask for last month's final file.
+- Home Assistant gets a new sensor with how many days EveryDollar's data is behind (a number only), for a phone alert.
+
 ## 0.56.1
 
 - Transactions: a note you wrote on a bank row because EveryDollar didn't have it yet now steps aside when a later EveryDollar file brings the same transaction, and the two match on their own. Your note is kept and comes back if that EveryDollar row goes away.
