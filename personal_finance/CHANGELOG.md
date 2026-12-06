@@ -2,6 +2,13 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.59.2
+
+- Reminders are quieter: no more "Pay <bill>" heads-ups before a due date. A bill, including the mortgage, only shows up once it's 7 days past due with no payment found, since most bills are automatic and payments take a few days to post.
+- No more "Net pay changed" reminders; the Pay page still shows changes.
+- A paycheck or payment that arrives up to a week early (for example before a holiday) now counts for its date instead of showing as missing.
+- Reminders page: a "Show only what's pending" switch hides the ones that are done.
+
 ## 0.59.1
 
 - Retirement: the Pensions list now includes pension income found in your deposits or added by hand, with whose it is and whether it's already being paid. Each pension is still counted once.
