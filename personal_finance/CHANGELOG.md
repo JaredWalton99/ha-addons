@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.60.1
+
+- Fixed: on pages with tabs (Dashboard, Net worth, Budget, Pay and others), the first tab didn't take you back once you were on another tab.
+
 ## 0.60.0
 
 - Retirement: the projection chart now marks when the house is paid off and when each income starts (pensions, Social Security).
