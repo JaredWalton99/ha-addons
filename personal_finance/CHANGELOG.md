@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.59.4
+
+- Retirement: "Income in retirement" now lists each income with whose it is and when it starts (for example Social Security from 67, a pension already being paid), and totals the first year everything is being paid. A note covers the years before that.
+
 ## 0.59.3
 
 - Fixed: the "Interest charged" reminder fired for a purchase with "fee" in the merchant's name. It now only looks at charges the card issuer marks as interest or a fee.
