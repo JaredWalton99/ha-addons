@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.59.0
+
+- Retirement: other retirement income. Pensions the app sees being deposited (like a teacher's pension) are added automatically as already being paid, and you can add more by hand with a start age and whose it is.
+- Retirement: the mortgage now follows its payoff date from Debt and goals, including any extra-payment plan. Principal and interest count until then and stop after; taxes and insurance continue.
+- Retirement: tick the spending categories that stop in retirement, and the suggested yearly spending drops by their last 12 months.
+
 ## 0.58.0
 
 - Retirement: load your Social Security statement from ssa.gov (the XML download) on the Retirement page, or drop it in Downloads for the Mac auto-upload. It fills in that person's birth year and monthly Social Security estimate, and shows the estimates from age 62 to 70. Changing the start age uses the statement's figure for that age.
