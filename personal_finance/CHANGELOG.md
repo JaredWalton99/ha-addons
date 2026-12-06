@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.60.0
+
+- Retirement: the projection chart now marks when the house is paid off and when each income starts (pensions, Social Security).
+- Retirement: change a pension's start age right from the Pensions list.
+- Retirement: pick each person's Social Security start age (62 to 70) from the plan; with an ssa.gov statement loaded, each age shows its monthly amount and the projection uses it.
+
 ## 0.59.4
 
 - Retirement: "Income in retirement" now lists each income with whose it is and when it starts (for example Social Security from 67, a pension already being paid), and totals the first year everything is being paid. A note covers the years before that.
