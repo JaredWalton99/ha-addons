@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.58.0
+
+- Retirement: load your Social Security statement from ssa.gov (the XML download) on the Retirement page, or drop it in Downloads for the Mac auto-upload. It fills in that person's birth year and monthly Social Security estimate, and shows the estimates from age 62 to 70. Changing the start age uses the statement's figure for that age.
+- Only the birth year and the estimates are kept: not the file, your name, your Social Security number or your earnings history.
+
 ## 0.57.0
 
 - EveryDollar reminder: when EveryDollar's data in the app is 3 or more days old and your bank has 5 or more newer transactions, you get a "Download this month's EveryDollar file" reminder. Budget and Transactions show a line saying how far behind it is. Early in a month, they also ask for last month's final file.
