@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.59.3
+
+- Fixed: the "Interest charged" reminder fired for a purchase with "fee" in the merchant's name. It now only looks at charges the card issuer marks as interest or a fee.
+
 ## 0.59.2
 
 - Reminders are quieter: no more "Pay <bill>" heads-ups before a due date. A bill, including the mortgage, only shows up once it's 7 days past due with no payment found, since most bills are automatic and payments take a few days to post.
