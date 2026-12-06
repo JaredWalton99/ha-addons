@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.59.1
+
+- Retirement: the Pensions list now includes pension income found in your deposits or added by hand, with whose it is and whether it's already being paid. Each pension is still counted once.
+
 ## 0.59.0
 
 - Retirement: other retirement income. Pensions the app sees being deposited (like a teacher's pension) are added automatically as already being paid, and you can add more by hand with a start age and whose it is.
