@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 0.56.1
+
+- Transactions: a note you wrote on a bank row because EveryDollar didn't have it yet now steps aside when a later EveryDollar file brings the same transaction, and the two match on their own. Your note is kept and comes back if that EveryDollar row goes away.
+
 ## 0.56.0
 
 - Credit cards are now counted when you pay them, like EveryDollar does (from October 2025). Card purchases become "Card purchase": they don't count as spending and never need a category or a note. The card payment from checking counts instead, under the category (or split) it carries.
