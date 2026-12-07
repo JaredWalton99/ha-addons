@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.0.4
+
+- Pay: PSRS (Missouri teacher pension) benefit statements are read like pay stubs: gross benefit, tax withheld and the deposit. The Mac auto-upload picks up the statement from Downloads.
+- Tax folder: Form 1099-R is read (gross, taxable amount, tax withheld, distribution code). A PSRS pension now expects its own 1099-R instead of a W-2.
+- Retirement: pensions can have a yearly cost-of-living raise (with the date of the first raise) and a survivor share. A PSRS pension found from its deposits uses the gross benefit from the latest statement.
+
 ## 1.0.3
 
 - Faster clicks: the reminders count in the sidebar is no longer re-checked on every page change. It refreshes only when something changed or every few minutes, and the server keeps the answer ready instead of rebuilding it each time.
