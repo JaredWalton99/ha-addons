@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.0.2
+
+- Pay: the chart now shows pay by month (12 bars) instead of one bar per paycheck: take-home, taxes, and 401(k)/HSA/pension/benefits, added up across everyone's paychecks. Hover a month to see each employer's part.
+- The Mac auto-upload connects over IPv4, so files no longer get stuck when the Mac looks up the Pi by its IPv6 address.
+
 ## 1.0.1
 
 - Pay: school-district "Wage Statement" pay stubs (the Employee Access PDF) are read like the other pay stubs: pay period, gross and net, taxes, pension contribution and benefits, and year to date. Each is matched to its paycheck deposit. The Mac auto-upload picks them up from Downloads.
