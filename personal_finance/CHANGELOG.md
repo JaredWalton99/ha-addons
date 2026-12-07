@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.0.3
+
+- Faster clicks: the reminders count in the sidebar is no longer re-checked on every page change. It refreshes only when something changed or every few minutes, and the server keeps the answer ready instead of rebuilding it each time.
+- Behind the scenes: the site now measures how long each page's data takes to load, so the slowest pages can be sped up next.
+
 ## 1.0.2
 
 - Pay: the chart now shows pay by month (12 bars) instead of one bar per paycheck: take-home, taxes, and 401(k)/HSA/pension/benefits, added up across everyone's paychecks. Hover a month to see each employer's part.
