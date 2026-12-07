@@ -2,6 +2,18 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.0.0
+
+Version 1.0: every part of the plan is built, and the books have been audited.
+
+- Every past month is signed off; bank transactions, EveryDollar and account balances agree.
+- Includes the Budget "Differs from EveryDollar" fix (0.60.2): it now compares with EveryDollar's own transactions.
+- Next: a speed pass on page clicks, then a full security review.
+
+## 0.60.2
+
+- Budget: "Differs from EveryDollar" now compares with EveryDollar's own transactions for the month, so it only appears when the two really disagree (for example a transaction entered twice in EveryDollar).
+
 ## 0.60.1
 
 - Fixed: on pages with tabs (Dashboard, Net worth, Budget, Pay and others), the first tab didn't take you back once you were on another tab.
