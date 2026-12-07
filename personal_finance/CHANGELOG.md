@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.0.1
+
+- Pay: school-district "Wage Statement" pay stubs (the Employee Access PDF) are read like the other pay stubs: pay period, gross and net, taxes, pension contribution and benefits, and year to date. Each is matched to its paycheck deposit. The Mac auto-upload picks them up from Downloads.
+
 ## 1.0.0
 
 Version 1.0: every part of the plan is built, and the books have been audited.
