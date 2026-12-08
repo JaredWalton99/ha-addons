@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.0.6
+
+- New look: a household crest (a W on a navy-to-purple shield) in the sidebar, as the browser tab icon and as the home-screen icon.
+- Banners: "Live Like No One Else" on the Dashboard and "Road to a Million" on Goals.
+
 ## 1.0.5
 
 - Faster first visit to each page: the site downloads the other pages in the background while you're idle, so a click doesn't wait for a download.
