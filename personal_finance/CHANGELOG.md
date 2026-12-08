@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.0.5
+
+- Faster first visit to each page: the site downloads the other pages in the background while you're idle, so a click doesn't wait for a download.
+- Without a password set, pages no longer re-check the sign-in setting on every click.
+
 ## 1.0.4
 
 - Pay: PSRS (Missouri teacher pension) benefit statements are read like pay stubs: gross benefit, tax withheld and the deposit. The Mac auto-upload picks up the statement from Downloads.
