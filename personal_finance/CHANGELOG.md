@@ -2,6 +2,11 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.0.8
+
+- Faster pages on the Pi: reports add up totals in the database instead of reading every transaction, balances read only the columns they need, the Dashboard's parallel requests share work and keep their database connections open, and a new database index speeds up card totals.
+- The add-on log now shows a request-timing summary every 15 minutes, with time spent in the database, to guide the next speed-ups.
+
 ## 1.0.7
 
 - New colours to match the crest: a navy-to-purple sidebar, indigo links and buttons, and a lavender marker on the page you're on. Dark mode has its own matching navy colours. Green, red and amber still mean good, problem and warning.
