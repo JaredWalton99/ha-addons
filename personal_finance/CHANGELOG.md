@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.0.7
+
+- New colours to match the crest: a navy-to-purple sidebar, indigo links and buttons, and a lavender marker on the page you're on. Dark mode has its own matching navy colours. Green, red and amber still mean good, problem and warning.
+
 ## 1.0.6
 
 - New look: a household crest (a W on a navy-to-purple shield) in the sidebar, as the browser tab icon and as the home-screen icon.
