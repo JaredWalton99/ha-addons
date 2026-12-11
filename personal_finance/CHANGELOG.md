@@ -2,6 +2,16 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.1.0
+
+Security update. Everyone is signed out once and signs in again.
+
+- Sign-in: sessions last 7 days and renew while you use the site. Log out now ends the session on the server, and People has "Your devices" with "Sign out all devices". Admins can sign out another person.
+- Password guessing is slowed per device instead of locking the account, so nobody can lock you out. Unknown usernames and wrong passwords get the same answer.
+- Browser protection: the site sends standard security headers, financial data is never cached by the browser, and the API documentation pages are off.
+- Logs: links with secret tokens (such as the calendar feed) are no longer written to the add-on log, and database errors no longer show data.
+- Uploads: a newer PDF reader runs each PDF in a separate, limited process; every upload has a size cap; spreadsheets are checked before opening; the Social Security XML reader refuses unsafe files.
+
 ## 1.0.8
 
 - Faster pages on the Pi: reports add up totals in the database instead of reading every transaction, balances read only the columns they need, the Dashboard's parallel requests share work and keep their database connections open, and a new database index speeds up card totals.
