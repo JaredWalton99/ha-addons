@@ -2,6 +2,12 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.1.1
+
+- Uploads no longer slow down the rest of the site while a PDF is being read.
+- If reading a PDF stalls, the site tries once more; a stall now counts as temporary, so the Mac auto-upload retries the file later instead of giving up on it.
+- Fixed an occasional error when several pages renewed the same sign-in at the same moment.
+
 ## 1.1.0
 
 Security update. Everyone is signed out once and signs in again.
