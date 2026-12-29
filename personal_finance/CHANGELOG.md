@@ -2,6 +2,13 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.2.0
+
+- New: a "Where the money went" chart at the top of the Dashboard shows how income splits into taxes, retirement and take-home, and where take-home went, for the year so far or a single month. On a phone it shows as simple bars and a list.
+- New: four tiles at the top of the Dashboard: net worth, this month's spending against the budget, what's left on the mortgage, and the top goal.
+- New: a Cash flow page in the sidebar with the full chart. Tap any part to see its categories and open their transactions.
+- Paychecks without a pay stub are estimated from the nearest stub, and marked as estimated.
+
 ## 1.1.1
 
 - Uploads no longer slow down the rest of the site while a PDF is being read.
