@@ -2,6 +2,10 @@
 
 Home Assistant shows this file on the add-on's update screen. Newest first.
 
+## 1.2.1
+
+- Fixed: signing in failed with a server error.
+
 ## 1.2.0
 
 - New: a "Where the money went" chart at the top of the Dashboard shows how income splits into taxes, retirement and take-home, and where take-home went, for the year so far or a single month. On a phone it shows as simple bars and a list.
